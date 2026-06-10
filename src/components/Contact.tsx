@@ -6,7 +6,7 @@ export default function Contact() {
       {/* fundo: foto de Martim Cesar */}
       <div className="absolute inset-0 -z-10" aria-hidden>
         <img
-          src="/contato-bg.jpg"
+          src={import.meta.env.BASE_URL + "contato-bg.jpg"}
           alt=""
           className="w-full h-full object-cover object-top opacity-50"
         />

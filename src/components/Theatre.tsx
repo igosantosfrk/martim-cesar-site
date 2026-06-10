@@ -6,7 +6,7 @@ export default function Theatre() {
       {/* fundo: ruinas / paisagem iberica (Quixote) */}
       <div className="absolute inset-0 -z-10" aria-hidden>
         <img
-          src="/teatro-bg.jpg"
+          src={import.meta.env.BASE_URL + "teatro-bg.jpg"}
           alt=""
           className="w-full h-full object-cover object-center opacity-65 sepia-[.45] saturate-[.85]"
         />
@@ -44,7 +44,7 @@ export default function Theatre() {
             <figure className="relative border border-gold/30 shadow-book overflow-hidden grain group">
               <div className="absolute inset-3 border border-gold/15 pointer-events-none z-10" />
               <img
-                src="/teatro-palco.jpg"
+                src={import.meta.env.BASE_URL + "teatro-palco.jpg"}
                 alt="Ator em cena como Dom Quixote, com elmo, escudo e lança"
                 loading="lazy"
                 className="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-[1.02]"
@@ -65,7 +65,7 @@ export default function Theatre() {
             <div className="mt-5 grid md:grid-cols-[1.2fr_1fr] gap-5">
               <figure className="relative border border-gold/25 shadow-book overflow-hidden grain">
                 <img
-                  src="/teatro-cartaz-2002.jpg"
+                  src={import.meta.env.BASE_URL + "teatro-cartaz-2002.jpg"}
                   alt="Cartaz original da montagem de 2002 de Don Quijote de la Mancha"
                   loading="lazy"
                   className="w-full h-full object-cover"

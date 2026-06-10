@@ -11,7 +11,7 @@ const items = [
     icon: Camera,
     title: "Retrato em alta resolução",
     desc: "Foto oficial do autor por Elis Vasconcellos, livre para uso editorial com crédito.",
-    href: "/martim-foto-elis-vasconcellos.jpg",
+    href: import.meta.env.BASE_URL + "martim-foto-elis-vasconcellos.jpg",
     cta: "Baixar foto",
   },
   {
@@ -38,7 +38,7 @@ export default function Press() {
         <div className="mt-16 grid lg:grid-cols-12 gap-10 items-stretch reveal">
           <figure className="lg:col-span-5 relative border border-gold/25 shadow-book overflow-hidden grain min-h-[320px]">
             <img
-              src="/martim-foto-elis-vasconcellos.jpg"
+              src={import.meta.env.BASE_URL + "martim-foto-elis-vasconcellos.jpg"}
               alt="Retrato de Martim César"
               loading="lazy"
               className="absolute inset-0 w-full h-full object-cover object-center"
